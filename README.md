@@ -132,3 +132,13 @@ Day 20: Capstone and reading real code
 
 Build a full app of your choice (suggestion: a task manager with login, cloud sync, and push notifications).
 Then read one real open-source codebase (see the list below) and write down three patterns you noticed and would reuse.
+
+
+
+
+
+https://xd.adobe.com/view/2b2e1d7f-283c-44f7-bbc7-758622c7d235-7e7d/specs/
+
+https://xd.adobe.com/view/ea488b22-9e03-487b-b116-3c7220aba540-bf1b/
+
+https://xd.adobe.com/view/02a13f84-f577-44f3-8b9d-84606e9efa3f-57f2/screen/ab927aee-bcf1-4d5a-b658-00a4dd83c2d4

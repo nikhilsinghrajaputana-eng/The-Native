@@ -5,7 +5,7 @@
  * @format
  */
 
-import { NewAppScreen } from '@react-native/new-app-screen';
+
 import { StatusBar, StyleSheet, useColorScheme, View, Text } from 'react-native';
 import {
   SafeAreaProvider,
@@ -27,14 +27,20 @@ function AppContent() {
   const safeAreaInsets = useSafeAreaInsets();
 
   return (
-    <View style={styles.container}>
+    // <View style={styles.container}>
+     <View
+      style={[
+        styles.container,
+        {
+          paddingTop: safeAreaInsets.top,
+          paddingBottom: safeAreaInsets.bottom,
+          paddingLeft: safeAreaInsets.left,
+          paddingRight: safeAreaInsets.right,
+        },
+      ]}>
      
-      {/* <NewAppScreen
-        templateFileName="App.tsx"
-        safeAreaInsets={safeAreaInsets}
-        
-      /> */}
-       <Text style={styles.nameText}>Ram Singh</Text>
+     
+       <Text style={styles.nameText} >Ram Singh</Text>
     </View>
   );
 }
@@ -42,6 +48,7 @@ function AppContent() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
+  
   },
   nameText:{
     fontSize:30,
